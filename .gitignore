@@ -1,0 +1,14 @@
+# Local secrets - never commit
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local vector store (rebuilt with `python rag_eternal_sunshine.py --rebuild`)
+qdrant_db/
+
+# Cached scene understanding (regenerated on the first run, see --rebuild-digests)
+scene_digests_*.json
